@@ -1,0 +1,58 @@
+cmake:
+  application:
+    configuration-dir: '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/deneme'
+    source-dir: '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/deneme'
+  board:
+    name: 'stm32f4_disco'
+    path:
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/boards/st/stm32f4_disco'
+    qualifiers: 'stm32f407xx'
+    revision: ''
+  devicetree:
+    bindings-dirs:
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/bindings'
+    files:
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/boards/st/stm32f4_disco/stm32f4_disco.dts'
+    include-dirs:
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/ambiq/dts'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/atmel/include'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/bouffalolab/include'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/bouffalolab/include/zephyr'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/gigadevice/include'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/microchip/include'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/microchip/dts'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/nuvoton/dts'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/nxp/dts'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/stm32/dts'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/modules/hal/ti/dts'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/include'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/include/zephyr'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/common'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/vendor'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/rx'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/x86'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/xtensa'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/sparc'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/riscv'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/posix'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/arm64'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/arm'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts/arc'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/dts'
+  kconfig:
+    files:
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr/boards/st/stm32f4_disco/stm32f4_disco_defconfig'
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/deneme/prj.conf'
+    user-files:
+     - '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/deneme/prj.conf'
+  toolchain:
+    name: 'zephyr'
+    path: '/home/bugraalp/zephyr-sdk-0.17.4'
+  zephyr:
+    version: '4.2.99'
+    zephyr-base: '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/zephyr'
+version: '0.1.0'
+west:
+  command: '/usr/bin/west build -b stm32f4_disco .'
+  topdir: '/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr'
+  version: '1.5.0'

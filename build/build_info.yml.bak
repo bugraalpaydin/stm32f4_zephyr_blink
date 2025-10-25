@@ -1,0 +1,4 @@
+west:
+  command: /usr/bin/west build -b stm32f4_disco .
+  topdir: /home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr
+  version: 1.5.0

@@ -1,0 +1,1 @@
+"mcuboot":"/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/bootloader/mcuboot":"/home/bugraalp/personalFiles/embedded/STM32/STM32CubeIDE/workspace_1.14.0/stm32f4_zephyr/bootloader/mcuboot/boot/zephyr/sysbuild"
